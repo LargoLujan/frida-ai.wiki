@@ -14,3 +14,4 @@
 - [Issues](https://github.com/LargoLujan/frida-ai/issues)
 - [Contributing](https://github.com/LargoLujan/frida-ai/blob/main/CONTRIBUTING.md)
 - [Security policy](https://github.com/LargoLujan/frida-ai/security/policy)
+- [Roadmap board](https://github.com/users/LargoLujan/projects/3)

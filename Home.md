@@ -29,3 +29,7 @@ An optional **Microsoft Graph mode** reads chats through the Graph API instead a
 - [Known limitations](https://github.com/LargoLujan/frida-ai#known-limitations)
 - [Releases](https://github.com/LargoLujan/frida-ai/releases)
 - [Contributing](https://github.com/LargoLujan/frida-ai/blob/main/CONTRIBUTING.md) and [Security policy](https://github.com/LargoLujan/frida-ai/security/policy)
+
+## Roadmap board
+
+The open work is tracked as issues on the public [Frida.ai roadmap](https://github.com/users/LargoLujan/projects/3) board, grouped by status: Backlog, Planned, In progress and Done. No dates are promised.
